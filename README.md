@@ -95,4 +95,4 @@ The full language specification is in [`SPEC.md`](./SPEC.md).
 
 ## License
 
-MPL-2.0
+Apache-2.0
