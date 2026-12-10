@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./axiom.svg" alt="Axiom" width="320">
-</p>
-
 # Jiggle
 
 **Many languages in. One binary out.**
